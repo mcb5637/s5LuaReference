@@ -225,3 +225,7 @@ Events.CPPLOGIC_EVENT_CALCULATE_ATTRACTION_USAGE = nil
 --- CppLogic.Logic.AttractionTriggerGetData() precalculated amount, player
 --- CppLogic.Logic.AttractionTriggerSetData(a) override amount
 Events.CPPLOGIC_EVENT_CALCULATE_ATTRACTION_LIMIT = nil
+
+--- CppLogic event. triggered by calls to CppLogic.UI.Commands.Script_SyncLuaCall (persists through replays).
+--- CppLogic.Logic.LuaEventGetData() exact parameters pased to CppLogic.UI.Commands.Script_SyncLuaCall
+Events.CPPLOGIC_EVENT_SYNC_LUA_CALL = nil
